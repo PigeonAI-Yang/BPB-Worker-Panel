@@ -99,7 +99,7 @@ async function buildWorker() {
         LOGIN_HTML_CONTENT: htmls['login'],
         ERROR_HTML_CONTENT: htmls['error'],
         PROXY_IP_HTML_CONTENT: htmls['proxy-ip'],
-        ICON_CONTENT: faviconBase64
+        ICON_CONTENT: faviconBase64, EMBEDED_SETTINGS: { accID: process.env.BPB_ACC_ID || '', accEmail: process.env.BPB_ACC_EMAIL || 'yd06301@gmail.com', apiToken: process.env.BPB_API_TOKEN || '', vlUUID: process.env.BPB_VL_UUID || '', trPass: process.env.BPB_TR_PASS || '', securePath: process.env.BPB_SECURE_PATH || 'panel', proxyIpMode: 'auto', proxyIPs: [], prefixes: [], mainDomain: 'bpb-worker-panel.yd06301.workers.dev', fallback: '', dohUrl: '' }
     };
 
     const worker = `Object.assign(globalThis, ${JSON.stringify(embededContents)});${script}`;
