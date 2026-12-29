@@ -1,0 +1,11 @@
+{
+  "name": "bpb-worker-panel",
+  "main": "dist/worker.js",
+  "compatibility_date": "2025-06-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "keep_vars": true,
+  "kv_namespaces": [
+    { "binding": "kv", "id": "3d5b9b9aff534bc092b8af5287301e42" }
+  ]
+}
