@@ -5,6 +5,7 @@
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
   "keep_vars": true,
+  "observability": { "enabled": true, "head_sampling_rate": 1 },
   "kv_namespaces": [
     { "binding": "kv", "id": "3d5b9b9aff534bc092b8af5287301e42" }
   ]
